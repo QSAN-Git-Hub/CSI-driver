@@ -68,7 +68,7 @@ spec:
             capabilities:
               add: ["SYS_ADMIN"]
             allowPrivilegeEscalation: true
-          image: qsandocker/qsan-xevo-csi:v1.4.0-3
+          image: qsandocker/qsan-xevo-csi:v1.4.0
           imagePullPolicy: Always
           args:
             - "-v=2"
