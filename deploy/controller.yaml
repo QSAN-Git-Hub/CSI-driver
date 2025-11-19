@@ -118,7 +118,7 @@ spec:
             - mountPath: /csi
               name: socket-dir
         - name: driver
-          image: qsandocker/qsan-xevo-csi:v1.4.0-3
+          image: qsandocker/qsan-xevo-csi:v1.4.0
           securityContext:
             privileged: true
             capabilities:
