@@ -1,0 +1,25 @@
+StorageClass:
+  FromExistingClassName: qsan-xevo-storage
+DriverInfo:
+  Name: xevo.csi.qsan.com
+  RequiredAccessModes:
+  - ReadWriteOnce
+  Capabilities:
+    persistence: true
+    multipods: true
+    RWX: true
+    block: true
+    exec: true
+    singleNodeVolume: true
+    controllerExpansion: true
+    nodeExpansion: true
+    volumeLimits: false
+    topology: true
+    readWriteOncePod: true
+  TopologyKeys:
+  - topology.qsan.com/fc
+  - topology.qsan.com/model
+  SupportedFsType:
+    ext3: {}
+    ext4: {}
+    xfs: {}
